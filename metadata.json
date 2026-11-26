@@ -1,0 +1,6 @@
+{
+  "name": "NIPPONCIV · 日本文明",
+  "description": "将真实日本47都道府县的地理、GDP、人口、新干线、产业与文化数据，转化为《文明》风格六边形战略地图的交互式数据可视化应用。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
